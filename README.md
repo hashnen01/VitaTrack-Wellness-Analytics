@@ -117,11 +117,11 @@ Add your three dashboard screenshots below:
 
 **Health Risk Analysis**
 
-![Health Risk Analysis](Screenshots/Health_Risk_Analysis.png)
+![Health Risk Analysis]([Screenshots/Health_Risk_Analysis.png](https://github.com/hashnen01/VitaTrack-Wellness-Analytics/blob/main/LifeStyle%20%26%20wellness%20Segmentation.png))
 
 **Lifestyle Segmentation**
 
-![Lifestyle Segmentation](Screenshots/Lifestyle_Segmentation.png)
+![Lifestyle Segmentation](https://github.com/hashnen01/VitaTrack-Wellness-Analytics/blob/main/LifeStyle%20%26%20wellness%20Segmentation.png)
 
 ## 8. Key Insights
 
