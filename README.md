@@ -113,7 +113,7 @@ Add your three dashboard screenshots below:
 
 **Wellness Overview**
 
-![Wellness Overview]([Screenshots/Wellness_Overview.png](https://github.com/hashnen01/VitaTrack-Wellness-Analytics/blob/main/Wellness%20Overview.png))
+![Wellness Overview](https://github.com/hashnen01/VitaTrack-Wellness-Analytics/blob/main/Wellness%20Overview.png)
 
 **Health Risk Analysis**
 
